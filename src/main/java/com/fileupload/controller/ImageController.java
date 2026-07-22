@@ -1,4 +1,4 @@
-package com.thiruacademy.controller;
+package com.fileupload.controller;
 
 import java.io.IOException;
 
